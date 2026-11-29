@@ -19,14 +19,9 @@ A performance testing project for the **DNCC e-Revenue portal** (`erevenue.dncc.
 7. [Understanding the Metrics](#-understanding-the-metrics)
 8. [Report Sections Explained](#-report-sections-explained)
 9. [Report Screenshots](#-report-screenshots)
-10. [Test Results Summary](#-test-results-summary)
-11. [Analysis & Observations](#-analysis--observations)
-12. [Conclusion](#-conclusion)
-13. [Recommendations](#-recommendations)
-14. [Project Structure](#-project-structure)
-15. [How to View the Report](#-how-to-view-the-report)
-16. [How to Re-run the Test](#-how-to-re-run-the-test)
-17. [Author](#-author)
+10. [How to View the Report](#-how-to-view-the-report)
+11. [How to Re-run the Test](#-how-to-re-run-the-test)
+12. [Author](#-author)
 
 ---
 
